@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:src="@drawable/calendario"
+            android:scaleType="centerCrop"
+            android:contentDescription="Ciclismo deportivo"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SPORT TRAINING PRO"
+            android:textColor="#22C58B"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CALENDARIO DEPORTIVO"
+            android:textColor="#FFFFFF"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Programación de actividades"
+            android:textColor="#22C58B"
+            android:textSize="15sp"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etFecha"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Fecha de entrenamiento (DD/MM/AAAA)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"
+            android:inputType="date"/>
+
+        <EditText
+            android:id="@+id/etActividad"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nombre de la actividad"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"/>
+
+        <EditText
+            android:id="@+id/etHora"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Hora de entrenamiento"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"/>
+
+        <EditText
+            android:id="@+id/etDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="top"
+            android:hint="Descripción de la actividad"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"/>
+
+        <Button
+            android:id="@+id/btnGuardarActividad"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="PROGRAMAR ACTIVIDAD"
+            android:textColor="#0F172A"
+            android:backgroundTint="#22C58B"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ACTIVIDADES PROGRAMADAS"
+            android:textColor="#22C58B"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Entrenamiento de resistencia&#10;&#10;• Trabajo de VO2 máximo&#10;&#10;• Recuperación activa&#10;&#10;• Sesión de fuerza"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:background="#1E293B"
+            android:padding="15dp"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

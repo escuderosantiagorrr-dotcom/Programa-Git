@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary_background">#0F172A</color>
+    <color name="surface_card">#1E293B</color>
+    <color name="accent_atleta">#10B981</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+</resources>

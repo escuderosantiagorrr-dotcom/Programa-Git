@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SPORT TRAINING PRO"
+                android:textColor="#22C58B"
+                android:textSize="23sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sistema de entrenamiento deportivo"
+                android:textColor="#94A3B8"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panel principal"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="35dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bienvenido, entrenador"
+                android:textColor="#94A3B8"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+
+            <ImageView
+                android:id="@+id/imgCiclista"
+                android:layout_width="367dp"
+                android:layout_height="169dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:background="#1E293B"
+                android:contentDescription="Ciclista entrenando en carretera"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ciclista_banner" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RESUMEN DE ACTIVIDAD"
+                android:textColor="#22C58B"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:layout_marginTop="30dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#1E293B"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:text="12"
+                        android:textColor="#FFFFFF"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text="Deportistas"
+                        android:textColor="#94A3B8"
+                        android:textSize="12sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="match_parent"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#1E293B"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:text="18 h"
+                        android:textColor="#22C58B"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text="Entrenamiento"
+                        android:textColor="#94A3B8"
+                        android:textSize="12sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MÓDULOS DEL SISTEMA"
+                android:textColor="#22C58B"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="30dp"/>
+
+            <Button
+                android:id="@+id/btnDeportistas"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="DEPORTISTAS"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="#1E293B"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnEntrenamientos"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="ENTRENAMIENTOS"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#1E293B"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnRendimiento"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="RENDIMIENTO DEPORTIVO"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#1E293B"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnCalendario"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="CALENDARIO"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#1E293B"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnSesion"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="INICIAR SESIÓN DEPORTIVA"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#22C58B"
+                android:textColor="#0F172A"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:contentDescription="Ciclista de alto rendimiento"
+            android:scaleType="centerCrop"
+            android:src="@drawable/rendimiento" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SPORT TRAINING PRO"
+            android:textColor="#22C58B"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RENDIMIENTO DEPORTIVO"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Indicadores de rendimiento"
+            android:textColor="#22C58B"
+            android:textSize="15sp"
+            android:layout_marginTop="25dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:text="325 W"
+                    android:textColor="#22C58B"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="FTP"
+                    android:textColor="#94A3B8"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="match_parent"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:text="185"
+                    android:textColor="#22C58B"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="FC máxima"
+                    android:textColor="#94A3B8"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:text="92 rpm"
+                    android:textColor="#22C58B"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="Cadencia"
+                    android:textColor="#94A3B8"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="match_parent"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1E293B"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:text="120"
+                    android:textColor="#22C58B"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="TSS"
+                    android:textColor="#94A3B8"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ANÁLISIS DEL DEPORTISTA"
+            android:textColor="#22C58B"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="30dp"/>
+
+        <EditText
+            android:id="@+id/etAnalisis"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="top"
+            android:hint="Escribir observaciones del rendimiento..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"/>
+
+        <Button
+            android:id="@+id/btnGuardarAnalisis"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="GUARDAR ANÁLISIS"
+            android:textColor="#0F172A"
+            android:backgroundTint="#22C58B"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
